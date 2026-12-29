@@ -15,7 +15,7 @@ Each row is one model x provider x resolution x audio combination, with the fiel
 Rows are grouped by model family below and sorted from cheapest to most expensive per second. Open a family to see its rows.
 
 <!-- TABLE:START -->
-361 rows, 15 model families, 14 providers. Last checked 2026-12-27.
+362 rows, 15 model families, 14 providers. Last checked 2026-12-29.
 
 | Model family | Rows | Cheapest (USD/s) | Most expensive (USD/s) |
 |---|---:|---|---|
@@ -24,7 +24,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Kling | 52 | $0.0295 (Kling 4.5, loopling, 480p) | $0.549 (Kling 4.0, fal.ai, 4k) |
 | LTX | 12 | $0.060 (LTX 2.3 Fast, fal.ai, 1080p) | $0.320 (LTX 2.3 Pro, fal.ai, 4k) |
 | Luma Ray | 17 | $0.012 (Luma Ray 3.2, Luma API, 360p) | $0.400 (Luma Ray 3.2, fal.ai, 1080p) |
-| MAGI | 1 | $0.0616 (MAGI-2, loopling, 1080p) | $0.0616 (MAGI-2, loopling, 1080p) |
+| MAGI | 2 | $0.0616 (MAGI-2, loopling, 1080p) | $0.077 (MAGI-2.5, loopling, 1080p) |
 | MiniMax Hailuo | 42 | $0.0125 (MiniMax H3 Lite, Replicate, 480p) | $0.160 (MiniMax H3 Max, fal.ai, 1080p) |
 | Muse Video | 1 | $0.0616 (Muse Video 2, loopling, 720p) | $0.0616 (Muse Video 2, loopling, 720p) |
 | PixVerse | 14 | $0.035 (PixVerse V6, fal.ai, 540p) | $0.252 (PixVerse V6 Max, fal.ai, 1080p) |
@@ -176,11 +176,12 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 </details>
 
 <details>
-<summary><b>MAGI</b> (1 rows, sorted by USD/s)</summary>
+<summary><b>MAGI</b> (2 rows, sorted by USD/s)</summary>
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
 | MAGI-2 | loopling | 1080p | yes | $0.0616 | $0.308 | $0.616 | high | [link](https://loopling.ai/developers/pricing) |  |
+| MAGI-2.5 | loopling | 1080p | yes | $0.077 | $0.385 | $0.770 | high | [link](https://loopling.ai/developers/pricing) |  |
 
 </details>
 
@@ -239,7 +240,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
-| Muse Video 2 | loopling | 720p | yes | $0.0616 | $0.308 | $0.616 | high | [link](https://loopling.ai/developers/pricing) | promo |
+| Muse Video 2 | loopling | 720p | yes | $0.0616 | $0.308 | $0.616 | high | [link](https://loopling.ai/developers/pricing) |  |
 
 </details>
 
