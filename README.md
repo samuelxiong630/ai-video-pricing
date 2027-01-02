@@ -15,25 +15,25 @@ Each row is one model x provider x resolution x audio combination, with the fiel
 Rows are grouped by model family below and sorted from cheapest to most expensive per second. Open a family to see its rows.
 
 <!-- TABLE:START -->
-362 rows, 15 model families, 14 providers. Last checked 2026-12-29.
+371 rows, 15 model families, 14 providers. Last checked 2027-01-02.
 
 | Model family | Rows | Cheapest (USD/s) | Most expensive (USD/s) |
 |---|---:|---|---|
 | Gemini Omni | 16 | $0.023 (Gemini Omni 1.2 Flash, Gemini API, 360p) | $0.310 (Gemini Omni 1.2 Flash, Replicate, 4k) |
 | HappyWan | 3 | $0.0385 (HappyWan, loopling, 480p) | $0.154 (HappyWan, loopling, 1080p) |
-| Kling | 52 | $0.0295 (Kling 4.5, loopling, 480p) | $0.549 (Kling 4.0, fal.ai, 4k) |
+| Kling | 54 | $0.0295 (Kling 4.5, loopling, 480p) | $0.549 (Kling 4.0, fal.ai, 4k) |
 | LTX | 12 | $0.060 (LTX 2.3 Fast, fal.ai, 1080p) | $0.320 (LTX 2.3 Pro, fal.ai, 4k) |
 | Luma Ray | 17 | $0.012 (Luma Ray 3.2, Luma API, 360p) | $0.400 (Luma Ray 3.2, fal.ai, 1080p) |
 | MAGI | 2 | $0.0616 (MAGI-2, loopling, 1080p) | $0.077 (MAGI-2.5, loopling, 1080p) |
 | MiniMax Hailuo | 42 | $0.0125 (MiniMax H3 Lite, Replicate, 480p) | $0.160 (MiniMax H3 Max, fal.ai, 1080p) |
 | Muse Video | 1 | $0.0616 (Muse Video 2, loopling, 720p) | $0.0616 (Muse Video 2, loopling, 720p) |
-| PixVerse | 14 | $0.035 (PixVerse V6, fal.ai, 540p) | $0.252 (PixVerse V6 Max, fal.ai, 1080p) |
+| PixVerse | 18 | $0.027 (PixVerse V7, loopling, 480p) | $0.252 (PixVerse V6 Max, fal.ai, 1080p) |
 | Runway | 4 | $0.050 (Runway Gen-4 Turbo, Runway API, unspecified) | $0.280 (Runway Aleph 2.0, Runway API, unspecified) |
-| Seedance | 90 | $0.010 (Seedance 1.0 Pro Fast, BytePlus ModelArk, 480p) | $1.84 (Seedance 2.5 (US region endpoint), fal.ai, 4k) |
+| Seedance | 91 | $0.010 (Seedance 1.0 Pro Fast, BytePlus ModelArk, 480p) | $1.84 (Seedance 2.5 (US region endpoint), fal.ai, 4k) |
 | Sora | 4 | $0.100 (Sora 2, OpenAI API, 720p) | $0.700 (Sora 2 Pro, OpenAI API, 1080p) |
 | Veo | 40 | $0.030 (Veo 3.1 Lite, Google Cloud Vertex AI, 720p) | $0.600 (Veo 3.1, fal.ai, 4k) |
 | Vidu | 14 | $0.035 (Vidu Q3 Turbo, fal.ai, 540p) | $0.390 (Vidu Q4, fal.ai, 4k) |
-| Wan | 51 | $0.015 (Wan 2.2 image-to-video Flash (wan2.2-i2v-flash), Alibaba Cloud Model Studio, 480p) | $0.280 (Wan 3.0 Prime, fal.ai, 1080p) |
+| Wan | 53 | $0.015 (Wan 2.2 image-to-video Flash (wan2.2-i2v-flash), Alibaba Cloud Model Studio, 480p) | $0.280 (Wan 3.0 Prime, fal.ai, 1080p) |
 
 <details>
 <summary><b>Gemini Omni</b> (16 rows, sorted by USD/s)</summary>
@@ -71,7 +71,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 </details>
 
 <details>
-<summary><b>Kling</b> (52 rows, sorted by USD/s)</summary>
+<summary><b>Kling</b> (54 rows, sorted by USD/s)</summary>
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
@@ -85,6 +85,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Kling 3.0 Omni | Kling AI API | 720p | no | $0.084 | $0.420 | $0.840 | high | [link](https://kling.ai/dev/pricing) |  |
 | Kling 3.0 Standard | fal.ai | 720p | no | $0.084 | $0.420 | $0.840 | medium | [link](https://fal.ai/models/fal-ai/kling-video/v3/standard/text-to-video) |  |
 | Kling O3 Standard | fal.ai | 720p | no | $0.084 | $0.420 | $0.840 | medium | [link](https://fal.ai/models/fal-ai/kling-video/o3/standard/text-to-video) |  |
+| Kling 4.0 | loopling | 720p | n/a | $0.0905 | $0.4525 | $0.905 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Kling 4.0 Flash | Replicate | 720p | n/a | $0.094 | $0.470 | $0.940 | high | [link](https://replicate.com/kwaivgi/kling-v4-flash) |  |
 | Kling 4.0 Flash | fal.ai | 720p | n/a | $0.094 | $0.470 | $0.940 | high | [link](https://fal.ai/models/kling/v4/flash/text-to-video) |  |
 | Kling 4.0 Flash (hosted by Runway) | Runway API | 720p | yes | $0.094 | $0.470 | $0.940 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
@@ -98,6 +99,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Kling O3 Standard | fal.ai | 720p | yes | $0.112 | $0.560 | $1.12 | medium | [link](https://fal.ai/models/fal-ai/kling-video/o3/standard/text-to-video) |  |
 | Kling 3.0 | Kling AI API | 720p | yes | $0.126 | $0.630 | $1.26 | high | [link](https://kling.ai/dev/pricing) |  |
 | Kling 3.0 Standard | fal.ai | 720p | yes | $0.126 | $0.630 | $1.26 | medium | [link](https://fal.ai/models/fal-ai/kling-video/v3/standard/text-to-video) |  |
+| Kling 4.0 | loopling | 1080p | n/a | $0.1355 | $0.6775 | $1.35 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Kling 4.5 | loopling | 1080p | yes | $0.1398 | $0.699 | $1.40 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Kling 2.6 | Replicate | unspecified | yes | $0.140 | $0.700 | $1.40 | high | [link](https://replicate.com/kwaivgi/kling-v2.6) |  |
 | Kling 2.6 Pro | fal.ai | unspecified | yes | $0.140 | $0.700 | $1.40 | high | [link](https://fal.ai/models/fal-ai/kling-video/v2.6/pro/text-to-video) |  |
@@ -245,22 +247,26 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 </details>
 
 <details>
-<summary><b>PixVerse</b> (14 rows, sorted by USD/s)</summary>
+<summary><b>PixVerse</b> (18 rows, sorted by USD/s)</summary>
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
+| PixVerse V7 | loopling | 480p | n/a | $0.027 | $0.135 | $0.270 | high | [link](https://loopling.ai/developers/pricing) |  |
 | PixVerse V6 | fal.ai | 540p | no | $0.035 | $0.175 | $0.350 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
 | PixVerse V6 | fal.ai | 540p | yes | $0.045 | $0.225 | $0.450 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
 | PixVerse V6 | fal.ai | 720p | no | $0.045 | $0.225 | $0.450 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
+| PixVerse V7 | loopling | 720p | n/a | $0.054 | $0.270 | $0.540 | high | [link](https://loopling.ai/developers/pricing) |  |
 | PixVerse V6 | fal.ai | 720p | yes | $0.060 | $0.300 | $0.600 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
 | PixVerse V6 | Replicate | 720p | no | $0.090 | $0.450 | $0.900 | high | [link](https://replicate.com/pixverse/pixverse-v6) |  |
 | PixVerse V6 | fal.ai | 1080p | no | $0.090 | $0.450 | $0.900 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
 | PixVerse V6 Max | fal.ai | 720p | no | $0.099 | $0.495 | $0.990 | high | [link](https://fal.ai/models/pixverse/v6/max/text-to-video) |  |
+| PixVerse V7 | loopling | 1080p | n/a | $0.108 | $0.540 | $1.08 | high | [link](https://loopling.ai/developers/pricing) |  |
 | PixVerse V6 | fal.ai | 1080p | yes | $0.115 | $0.575 | $1.15 | high | [link](https://fal.ai/models/fal-ai/pixverse/v6/text-to-video) |  |
 | PixVerse V6 | Replicate | 720p | yes | $0.120 | $0.600 | $1.20 | high | [link](https://replicate.com/pixverse/pixverse-v6) |  |
 | PixVerse V6 Max | fal.ai | 720p | yes | $0.135 | $0.675 | $1.35 | high | [link](https://fal.ai/models/pixverse/v6/max/text-to-video) |  |
 | PixVerse V6 | Replicate | 1080p | no | $0.180 | $0.900 | $1.80 | high | [link](https://replicate.com/pixverse/pixverse-v6) |  |
 | PixVerse V6 Max | fal.ai | 1080p | no | $0.198 | $0.990 | $1.98 | high | [link](https://fal.ai/models/pixverse/v6/max/text-to-video) |  |
+| PixVerse V7 | loopling | 2k | n/a | $0.2025 | $1.01 | $2.02 | high | [link](https://loopling.ai/developers/pricing) |  |
 | PixVerse V6 | Replicate | 1080p | yes | $0.230 | $1.15 | $2.30 | high | [link](https://replicate.com/pixverse/pixverse-v6) |  |
 | PixVerse V6 Max | fal.ai | 1080p | yes | $0.252 | $1.26 | $2.52 | high | [link](https://fal.ai/models/pixverse/v6/max/text-to-video) |  |
 
@@ -279,7 +285,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 </details>
 
 <details>
-<summary><b>Seedance</b> (90 rows, sorted by USD/s)</summary>
+<summary><b>Seedance</b> (91 rows, sorted by USD/s)</summary>
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
@@ -291,6 +297,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 1.0 Pro | Replicate | 480p | n/a | $0.030 | $0.150 | $0.300 | high | [link](https://replicate.com/bytedance/seedance-1-pro) |  |
 | Seedance 1.0 Lite | Replicate | 720p | n/a | $0.036 | $0.180 | $0.360 | high | [link](https://replicate.com/bytedance/seedance-1-lite) |  |
 | Seedance 2.0 Fast | loopling | 480p | n/a | $0.0375 | $0.1875 | $0.375 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 Flash | loopling | 480p | n/a | $0.0384 | $0.192 | $0.384 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Seedance 2.0 Mini | BytePlus ModelArk | 480p | n/a | $0.040 | $0.200 | $0.400 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 1.0 Pro Fast | BytePlus ModelArk | 1080p | n/a | $0.048 | $0.240 | $0.480 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 1.0 Pro Fast | fal.ai | 1080p | n/a | $0.0486 | $0.243 | $0.486 | high | [link](https://fal.ai/models/fal-ai/bytedance/seedance/v1/pro/fast/image-to-video) |  |
@@ -358,7 +365,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 2.6 | loopling | 1080p | n/a | $0.479 | $2.40 | $4.79 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Seedance 2.5 | BytePlus ModelArk | 1080p | n/a | $0.569 | $2.85 | $5.69 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 2.5 | Pika Developer API | 1080p | n/a | $0.5971 | $2.99 | $5.97 | medium | [link](https://dev.pika.art/models/bytedance/seedance-2.5/text-to-video/pricing) |  |
-| Seedance 2.0 | loopling | 4k | n/a | $0.5987 | $2.99 | $5.99 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.0 | loopling | 4k | n/a | $0.598 | $2.99 | $5.98 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Seedance 2.5 (hosted by Runway) | Runway API | 1080p | n/a | $0.680 | $3.40 | $6.80 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Seedance 2.0 | fal.ai | 1080p | n/a | $0.682 | $3.41 | $6.82 | high | [link](https://fal.ai/models/bytedance/seedance-2.0/text-to-video) |  |
 | Seedance 2.5 | loopling | 4k | n/a | $0.7035 | $3.52 | $7.04 | high | [link](https://loopling.ai/developers/pricing) |  |
@@ -459,7 +466,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 </details>
 
 <details>
-<summary><b>Wan</b> (51 rows, sorted by USD/s)</summary>
+<summary><b>Wan</b> (53 rows, sorted by USD/s)</summary>
 
 | Model | Provider | Res | Audio | USD/s | USD/5s | USD/10s | Conf | Source | Notes |
 |---|---|---|---|---:|---:|---:|---|---|---|
@@ -482,6 +489,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Wan 3.0 | Replicate | 720p | n/a | $0.070 | $0.350 | $0.700 | high | [link](https://replicate.com/alibaba/wan-3) |  |
 | Wan 2.6 Flash | fal.ai | 1080p | n/a | $0.075 | $0.375 | $0.750 | high | [link](https://fal.ai/models/wan/v2.6/image-to-video/flash) |  |
 | Wan 2.6 image-to-video Flash (wan2.6-i2v-flash) | Alibaba Cloud Model Studio | 1080p | yes | $0.075 | $0.375 | $0.750 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
+| Wan 3.0 | loopling | 720p | n/a | $0.077 | $0.385 | $0.770 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Wan 2.2 text-to-video Plus (wan2.2-t2v-plus) | Alibaba Cloud Model Studio | 1080p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
 | Wan 2.5 (text-to-video) | Replicate | 720p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://replicate.com/wan-video/wan-2.5-t2v) |  |
 | Wan 2.5 Preview | fal.ai | 720p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://fal.ai/models/fal-ai/wan-25-preview/text-to-video) |  |
@@ -509,6 +517,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Wan 2.7 (image-to-video) | Replicate | 1080p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://replicate.com/wan-video/wan-2.7-i2v) |  |
 | Wan 2.7 image-to-video (wan2.7-i2v) | Alibaba Cloud Model Studio | 1080p | yes | $0.150 | $0.750 | $1.50 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
 | Wan 2.7 text-to-video (wan2.7-t2v) | Alibaba Cloud Model Studio | 1080p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
+| Wan 3.0 | loopling | 1080p | n/a | $0.154 | $0.770 | $1.54 | high | [link](https://loopling.ai/developers/pricing) |  |
 | Wan 3.0 | fal.ai | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://fal.ai/models/alibaba/wan-3.0/text-to-video) |  |
 | Wan 3.0 (hosted by Runway) | Runway API | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Wan 3.0 (wan3.0-video) | Alibaba Cloud Model Studio | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) | promo |
